@@ -44,8 +44,7 @@ These MATLAB functions support the multi-resolution Aitchison decomposition, den
 | `fast_aitchison_denoise.m` | Performs fast Aitchison coefficient denoising using the observations, covariance estimates, and prior parameters. |
 
 ### 5. Low-light Condition dataset
-|---|---|
-| `astro_dataset` | 16 images of the night sky taken with a smartphone |
+| `astro_dataset` | 16 images of the night sky taken with a smartphone. |
 
 ## Running the Project
 
