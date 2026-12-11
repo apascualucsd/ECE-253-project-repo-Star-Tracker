@@ -30,7 +30,6 @@ The project also includes a DAOStarFinder-based detection script to compare star
 | File | Description |
 |---|---|
 | `test_centroids_DAO.py` | Uses Photutils DAOStarFinder to detect star candidates across the Original, Zhang, and Aitchison image folders. |
-| `test_centroids2_DAO.py` | Additional DAOStarFinder detection and analysis script. |
 
 ### 4. Aitchison Helper Functions
 
@@ -43,15 +42,6 @@ These MATLAB functions support the multi-resolution Aitchison decomposition, den
 | `diagonal_decomposition.m` | Performs diagonal Aitchison decomposition. |
 | `three_orientation_reconstruction.m` | Reconstructs the image using the horizontal, vertical, and diagonal coefficients. |
 | `fast_aitchison_denoise.m` | Performs fast Aitchison coefficient denoising using the observations, covariance estimates, and prior parameters. |
-
-## MATLAB Backup Files
-
-Files ending in `.asv` are MATLAB autosave backup files:
-
-- `fast_aitchison_denoise.asv`
-- `horizontal_decomposition.asv`
-
-These are automatically generated backups of MATLAB scripts and are not required to run the project. The corresponding `.m` files contain the actual MATLAB functions.
 
 ## Running the Project
 
