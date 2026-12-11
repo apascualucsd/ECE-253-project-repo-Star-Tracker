@@ -60,6 +60,7 @@ These MATLAB functions support the multi-resolution Aitchison decomposition, den
 ## Notes
 
 - Update image paths in the MATLAB and Python scripts to match your local project directory.
+- Update loops for different sets of images within dataset, currently set to process images 11-15
 - The MATLAB helper functions must remain accessible in the MATLAB working directory or on the MATLAB search path.
 - The Original, Zhang, and Aitchison image folders must contain the corresponding images expected by the DAO detection script.
 - Use consistent image dimensions and detection parameters when comparing the three image-processing approaches.
