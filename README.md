@@ -2,10 +2,12 @@
 
 ## Project Overview
 
-This project implements two image-enhancement and noise-reduction methods for low-light smartphone astrophotography:
+This project implements four image-enhancement and noise-reduction methods for low-light smartphone astrophotography:
 
 1. **Aitchison Denoising (Miller et al.)** – Multi-resolution denoising using Aitchison coefficients and covariance estimation.
 2. **Selective Enhancement and Joint Bilateral Filtering (Zhang et al.)** – Dark-channel-guided selective enhancement followed by joint bilateral filtering.
+3. **Adaptive Kernel Deblurring (Krishnan et al.)** - Sparsity measurement based kernel estimation that gradually increases in size ad the algorithms runs.  
+4. **Prior Based Deblurring (Shan et al.)** - MAP probabilistic latent image and kernel estimation.
 
 The project also includes a DAOStarFinder-based detection script to compare star candidates across the Original, Zhang, and Aitchison images.
 
@@ -25,13 +27,19 @@ The project also includes a DAOStarFinder-based detection script to compare star
 | `Bilateral_demo2.m` | Runs the modified Zhang enhancement and joint bilateral filtering algorithm on a single image. |
 | `Bilateral_demo3.m` | Runs the modified Zhang enhancement and joint bilateral filtering algorithm on five images. |
 
-### 3. Star Detection
+### 3. Deblurring 
+
+Instructions for running the deblurring algorithms is located in `Deblurring/Instructions.pdf`
+
+`image_blurring.py` is used to generate synthetic blur.
+
+### 4. Star Detection
 
 | File | Description |
 |---|---|
 | `test_centroids_DAO.py` | Uses Photutils DAOStarFinder to detect star candidates across the Original, Zhang, and Aitchison image folders. |
 
-### 4. Aitchison Helper Functions
+### 5. Aitchison Helper Functions
 
 These MATLAB functions support the multi-resolution Aitchison decomposition, denoising, and reconstruction process.
 
@@ -43,11 +51,11 @@ These MATLAB functions support the multi-resolution Aitchison decomposition, den
 | `three_orientation_reconstruction.m` | Reconstructs the image using the horizontal, vertical, and diagonal coefficients. |
 | `fast_aitchison_denoise.m` | Performs fast Aitchison coefficient denoising using the observations, covariance estimates, and prior parameters. |
 
-### 5. Low-light Condition dataset
+### 6. Low-light Condition dataset
 
 | File | Description |
 |---|---|
-| `astro_dataset` | 16 images of the night sky taken with a smartphone. |
+| `astro_dataset` | 46 images of the night sky taken with a smartphone. |
 
 ## Running the Project
 
