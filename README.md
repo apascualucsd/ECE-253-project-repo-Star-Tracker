@@ -67,6 +67,10 @@ These MATLAB functions support the multi-resolution Aitchison decomposition, den
 - Run `Bilateral_demo2.m` to process a single image.
 - Run `Bilateral_demo3.m` to process five images.
 
+### Deblurring
+
+Instructions for running the deblurring algorithms is located in `Deblurring/Instructions.pdf`
+
 ### Star Detection
 - Run `test_centroids_DAO.py` to compare detected star candidates across the Original, Zhang, and Aitchison image folders.
 - Ensure the required Python packages, including OpenCV, NumPy, Matplotlib, Photutils, and scikit-image, are installed.
