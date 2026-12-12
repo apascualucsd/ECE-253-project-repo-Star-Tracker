@@ -57,7 +57,7 @@ opts.use_ycbcr = 1;
 %fn = 'mukta.jpg'; opts.kernel_size = 27; opts.use_ycbcr = 0; opts.min_lambda = 200;
 
 % From Cho/Lee et. al. SIGGRAPH Asia 2009
-fn = 'data_5_denoise_2.png'; opts.kernel_size = 31;
+fn = 'fishes.jpg'; opts.kernel_size = 31;
 %fn = '/misc/FergusGroup/dilip/BlurrImaes_UTubingen/Blurry3_8.png';
 %opts.kernel_size = 45;
 
